@@ -1,10 +1,10 @@
-⚡ FluxDroid
+**⚡ FluxDroid**
 
 FluxDroid is a PyQt6-powered Android desktop environment for Windows featuring embedded app mirroring, realtime device controls, and a Samsung DeX-inspired UI powered by ADB and FluxEngine.
 
 ---
 
-✨ Features
+*✨ Features*
 
 - Embedded Android app mirroring
 - Win32 scrcpy window integration
@@ -19,7 +19,7 @@ FluxDroid is a PyQt6-powered Android desktop environment for Windows featuring e
 
 ---
 
-🛠 Technologies
+*🛠 Technologies*
 
 - Python
 - PyQt6
@@ -30,7 +30,7 @@ FluxDroid is a PyQt6-powered Android desktop environment for Windows featuring e
 
 ---
 
-📦 Final Package
+*📦 Final Package*
 
 The final packaged build includes:
 
@@ -43,13 +43,7 @@ Built using PyInstaller for portable Windows deployment.
 
 ---
 
-🚀 Launch
-
-FluxDroid.exe
-
----
-
-📁 Structure
+*📁 Structure*
 
 Assets/
 MirrorComponent/
@@ -58,7 +52,7 @@ FluxDroid.exe
 
 ---
 
-⚠️ Notes
+*⚠️ Notes*
 
 - USB debugging must be enabled
 - Android device must authorize ADB
@@ -66,6 +60,6 @@ FluxDroid.exe
 
 ---
 
-🎯 Goal
+*🎯 Goal*
 
 FluxDroid aims to deliver a lightweight Android desktop experience on Windows with integrated mirroring, multitasking, and realtime controls.
