@@ -39,6 +39,14 @@ The final packaged build includes:
 - adb.exe
 - Required assets and dependencies
 
+* Screenshots *
+  
+<img width="1600" height="900" alt="flux1" src="https://github.com/user-attachments/assets/c899c54c-8b6c-492a-83b1-caf9baf5a7a2" />
+<img width="1595" height="892" alt="flux2" src="https://github.com/user-attachments/assets/2c3e4806-5497-4e86-8979-93da7093695e" />
+<img width="1599" height="900" alt="flux3" src="https://github.com/user-attachments/assets/ac779cee-a710-4b52-a969-df2dc66bb072" />
+
+
+
 Built using PyInstaller for portable Windows deployment.
 
 ---
