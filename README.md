@@ -2,9 +2,9 @@
   
 
 
-  # <img width="50" height="50" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" /> 🚀 Ultimate V2.0 is OUT!!
+  ##  🚀 Ultimate V2.0 is OUT!!
   
-  **🖥️ FluXDroid V2.0**
+  **<img width="20" height="20" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" /> FluXDroid V2.0**
   
   *A powerful, lightweight, and absolutely gorgeous Android desktop environment for Windows.*
   
