@@ -76,7 +76,7 @@ The final packaged build includes literally one file:
 ### 📸 Overview
 
 
-https://github.com/user-attachments/assets/bd71ec44-5570-43a0-92b6-9c6e23e58f15
+<video src="https://github.com/user-attachments/assets/bd71ec44-5570-43a0-92b6-9c6e23e58f15" width="100%" controls autoplay loop muted></video>
 
 
 
