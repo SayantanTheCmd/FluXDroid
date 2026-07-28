@@ -73,11 +73,13 @@ The final packaged build includes literally one file:
 
 ---
 
-### 📸 Screenshots
-*(Coming from V1 - Updated V2 screens coming soon!)*
-<img width="1600" height="900" alt="flux1" src="https://github.com/user-attachments/assets/c899c54c-8b6c-492a-83b1-caf9baf5a7a2" />
-<img width="1595" height="892" alt="flux2" src="https://github.com/user-attachments/assets/2c3e4806-5497-4e86-8979-93da7093695e" />
-<img width="1599" height="900" alt="flux3" src="https://github.com/user-attachments/assets/ac779cee-a710-4b52-a969-df2dc66bb072" />
+### 📸 Overview
+
+
+https://github.com/user-attachments/assets/bd71ec44-5570-43a0-92b6-9c6e23e58f15
+
+
+
 
 ---
 
