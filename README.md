@@ -13,7 +13,7 @@
   
   <br>
 
-  **Created with 💖 by [SayantanJ](https://github.com/SayantanJ)**
+  **Created with 💖 by [SayantanJ](https://github.com/SayantanTheCmd)or u can call SayantanJ**
 </div>
 
 ---
