@@ -1,8 +1,8 @@
 <div align="center">
-  <img width="100" height="100" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" />
+  
 
 
-  # 🚀 Ultimate V2.0 is OUT!!
+  # <img width="50" height="50" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" /> 🚀 Ultimate V2.0 is OUT!!
   
   **🖥️ FluXDroid V2.0**
   
