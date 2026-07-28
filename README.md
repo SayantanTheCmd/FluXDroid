@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/user-attachments/assets/c899c54c-8b6c-492a-83b1-caf9baf5a7a2" alt="FluXDroid Logo" width="200" />
-  
+  <img width="512" height="512" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" />
+
+
   # 🚀 Ultimate V2.0 is OUT!!
   
   **🖥️ FluXDroid V2.0**
