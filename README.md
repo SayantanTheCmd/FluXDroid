@@ -2,10 +2,8 @@
   
 
 
-  ##  🚀 Ultimate V2.0 is OUT!!
-  
-  **<img width="40" height="40" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" /> ## FluXDroid V2.0**
-  
+  ##  <img width="40" height="40" alt="emulator" src="https://github.com/user-attachments/assets/bae94d64-6df1-49ec-b2b1-c606dbe98139" /> FluXDroid V2.0 Ultimate V2.0 is OUT!!
+ 
   *A powerful, lightweight, and absolutely gorgeous Android desktop environment for Windows.*
   
   [![Made with Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
